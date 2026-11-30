@@ -44,7 +44,7 @@ Purpose: Create a Digit Extractor application that prompts the user for an integ
 		  {
 		                System.out.println("The ones place digit is: " + numObj.getOnes());
 		  } 
-		         //displaying out the tenth place
+		         //displaying out the tens place
 		            else if (choice.equalsIgnoreCase("T")) 
 		  {
 		                System.out.println("The tens place digit is: " + numObj.getTens());
