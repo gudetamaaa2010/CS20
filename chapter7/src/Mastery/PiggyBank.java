@@ -9,13 +9,17 @@ Purpose: Create an MySavings application that that displays a menu of choices fo
 
 		public class PiggyBank 
 	{
-        //declaring private variables
+       
+		//declaring private variables
 		private int pennies;
 		private int nickels;
 		private int dimes;
 		private int quarters;
     
+		//constructor method
+		public PiggyBank() 
 	{
+		
 		//setting initial values to zero
         pennies = 0;
         nickels = 0;
@@ -128,5 +132,5 @@ Purpose: Create an MySavings application that that displays a menu of choices fo
     } 
     }
 	}
-
+	
 
