@@ -5,11 +5,11 @@ Purpose: Create a RandomStats application that generates 500 random numbers betw
 */
     		
 
-	package Mastery;
+		package Mastery;
 
 		public class RandomStats 
 	{
-
+				//main method
 		public static void main(String[] args) 
 	{
 	
