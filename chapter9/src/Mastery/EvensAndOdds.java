@@ -3,7 +3,7 @@ Program: Even And Odds         Last Date of this Revision: December 11, 2026
 
 Purpose: Create an EvenAndOdd application that generates 25 random integers between 0-99 and then displays all the even on one line and all the odds onto the next line.
 */
-    //
+    
 	package Mastery;
 
      public class EvensAndOdds 
